@@ -25,7 +25,7 @@ cramer/
     └── bert4rec.py    
 ```
 
-
+---
 
 ## 2) File-by-file (one-line purpose)
 
@@ -61,7 +61,6 @@ pip install torch recbole transformers
 * This code expects a **RecBole checkpoint** (`.pth`) produced by training **SASRec** or **BERT4Rec**.
 * For request-aware training, your Interaction (`.inter` file) must include `req_text` (token\_seq or string) and optionally `sid`.
 * The CLI rebuilds a RecBole dataset with:
-
   ```yaml
   load_col:
     inter: [user_id, item_id, timestamp, req_text, sid]
