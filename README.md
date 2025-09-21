@@ -26,7 +26,6 @@ cramer/
 ```
 
 
----
 
 ## 2) File-by-file (one-line purpose)
 
